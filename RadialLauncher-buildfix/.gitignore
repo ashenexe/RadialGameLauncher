@@ -1,0 +1,11 @@
+# Build output
+RadialLauncher.exe
+assets/app.ico
+
+# User data (never commit these)
+*.lnk
+
+# OS
+Thumbs.db
+Desktop.ini
+*.tmp

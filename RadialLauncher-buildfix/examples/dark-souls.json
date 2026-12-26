@@ -1,0 +1,11 @@
+{
+  "group": "Dark Souls",
+  "accent": "#FF7A2E",
+  "theme": "glass",
+  "icon": "wheel.ico",
+  "items": [
+    { "label": "Dark Souls 1", "path": "C:/Games/DS1/DarkSoulsRemastered.exe" },
+    { "label": "Dark Souls 3", "path": "C:/Games/DS3/DarkSoulsIII.exe",
+      "args": "-nosplash", "workingDir": "C:/Games/DS3" }
+  ]
+}
